@@ -1,0 +1,22 @@
+# Git
+.git
+.gitignore
+
+# Go build files
+bin/
+obj/
+*.exe
+*.test
+*.out
+*.log
+tmp/
+
+# Docker and K8s manifests
+kubernetes/
+scripts/
+docker-compose.yml
+Dockerfile
+*.md
+
+# Evidence folder
+evidence/
