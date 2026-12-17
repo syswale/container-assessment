@@ -30,3 +30,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# downloaded tool binaries
+kubectl
+kind
+*.cp
